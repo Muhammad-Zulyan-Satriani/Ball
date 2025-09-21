@@ -1,0 +1,60 @@
+h1 {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+p {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+div {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.circle {
+    animation: bounce 1s;
+    transform: translateY(0px);
+    animation-iteration-count: infinite;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    right: 50%;
+    bottom: 50%;
+    transform: translate(-50%);
+}
+
+@keyframes bounce {
+         0%{
+            top: 0;
+            -webkit-animation-timing-function: ease-in
+        }
+
+        55%{}
+
+        55%{
+            top: 300px;
+            height: 300px;
+            -webkit-animation-timing-function: ease-in
+        }
+        65%{
+            top: 150px;
+            height: 260px;
+            -webkit-animation-timing-function: ease-out
+        }
+         90%{
+            top: 0;
+            -webkit-animation-timing-function: ease-in
+        }
+         100%{
+            top: 0;
+            -webkit-animation-timing-function: ease-out
+            
+        }
+}
